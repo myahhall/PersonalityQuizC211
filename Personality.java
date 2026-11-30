@@ -72,7 +72,7 @@ public class Personality {
 		for(PersonalityType type: personality){
 			result += type.getName() + " ";
 		}
-		result += "Personality Type:";
+		result += "personality type:\n";
 		for(PersonalityType type: personality){
 			result += "\n" + type.getDescription() + "\n";
 		}

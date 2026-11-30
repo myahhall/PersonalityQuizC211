@@ -44,5 +44,10 @@ public class Choice {
 		this.personalityType = personalityType;
 	}
 	
+	@Override
+    public String toString() {
+        return text;
+    }
+	
 
 }

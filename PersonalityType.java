@@ -41,6 +41,8 @@ public class PersonalityType {
 	public void setDescription(String description) {
 		this.description = description;
 	}
+	
+	// Returning the personality type name and description as a string
 	@Override
     public String toString() {
         return name + ":\n" + description;

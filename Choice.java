@@ -44,6 +44,7 @@ public class Choice {
 		this.personalityType = personalityType;
 	}
 	
+	// Returning the answer choice as a string 
 	@Override
     public String toString() {
         return text;

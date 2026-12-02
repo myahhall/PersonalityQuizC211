@@ -58,7 +58,8 @@ public class Question {
 	public void setAnswerIndex(int answerIndex) {
 		this.answerIndex = answerIndex;
 	}
-
+	
+	// Returning the question text and numbered answer choices.
 	@Override
     public String toString() {
 		String result = text;

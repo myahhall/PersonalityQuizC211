@@ -13,4 +13,4 @@ A Java-based personality quiz that determines whether a user is an introvert or 
 ## Seth Horban
 - PersonalityScore.java - Stores the score associated with a personality type.
 - Personality.java - Manages the personality scores used to determine quiz results.
-- Test Code - Runs the personality quiz and tests how the classes work together.
+- Quiz.java - Runs the personality quiz and tests how the classes work together.

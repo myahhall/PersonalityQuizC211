@@ -59,4 +59,13 @@ public class Question {
 		this.answerIndex = answerIndex;
 	}
 
+	@Override
+    public String toString() {
+		String result = text;
+		for(int i = 0; i < options.length; i++){
+			result += "\n" + (i+1) + ". "  + options[i].getText();
+		}
+		result += "\n";
+        return result;
+    }
 }

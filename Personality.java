@@ -4,6 +4,7 @@
  * Date: 11/23/2026
  * Description: This class represents an individual's personality comprised of many PersonalityScores
  */
+
 import java.util.ArrayList;
 
 public class Personality {
@@ -20,6 +21,7 @@ public class Personality {
 		this.personalityScores = personalityScores;
 	}
 	
+	// Returning the score for a specific personality type
 	public int getScore(PersonalityType type){
 		for (PersonalityScore score : personalityScores) {
    			if (score.getPersonalityType() == type) {
@@ -32,6 +34,7 @@ public class Personality {
 		return -1;
 	}
 	
+	// Setting the score for a specific personality type
 	public void setScore(PersonalityType type, int val){
 		for (PersonalityScore score : personalityScores) {
    			if (score.getPersonalityType() == type) {
@@ -41,7 +44,8 @@ public class Personality {
 		}
 		personalityScores.add(new PersonalityScore(type, val));
 	}
-
+	
+	// Adding points to the personality score
 	public void addScore(PersonalityType type, int val){
 		for (PersonalityScore score : personalityScores) {
    			if (score.getPersonalityType() == type) {
@@ -51,6 +55,8 @@ public class Personality {
 		}
 		personalityScores.add(new PersonalityScore(type, val));
 	}
+	
+	// Determining which personality types have the highest score
 	public ArrayList<PersonalityType> calculatePersonality(){
 		ArrayList<PersonalityType> types = new ArrayList<PersonalityType>();
 		int highscore = 0;
@@ -65,6 +71,8 @@ public class Personality {
 		}
 		return types;
 	}
+	
+	// Returning the personality results and descriptions as a String
 	@Override
     public String toString() {
 		ArrayList<PersonalityType> personality = calculatePersonality();

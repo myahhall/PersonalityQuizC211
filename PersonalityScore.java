@@ -39,10 +39,12 @@ public class PersonalityScore {
 	
 	// Updating the value of the personality score
 	public void setScore(int score) {
-		//set new score to zero if an attempt is made to make the score negative
+		// Set new score to zero if an attempt is made to make the score negative
 		if(score < 0) score = 0;
 		this.score = score;
 	}
+	
+	// Returning the personality type name and its associated score
 	@Override
     public String toString() {
         return personalityType.getName() + ": " + score;
